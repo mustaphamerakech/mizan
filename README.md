@@ -2,9 +2,9 @@
 
 **[⬇️ Télécharger Mizan.apk · تحميل التطبيق](https://github.com/mustaphamerakech/mizan/releases/latest/download/Mizan.apk)**
 
-Gestion de magasin sur téléphone Android : vente, stock, dates de péremption, caisse, dettes, laiterie. En français et en arabe, sans Internet : les données restent dans le téléphone. L'app demande un code d'activation.
+Gestion de magasin sur téléphone Android : vente, stock, dates de péremption, caisse, dettes, laiterie. Un ou plusieurs téléphones, reliés par le Wi-Fi du magasin ou un partage de connexion. En français et en arabe, sans serveur : les données restent dans les téléphones du magasin. L'app demande un code d'activation.
 
-تسيير المحل على هاتف أندرويد: البيع، المخزون، تواريخ الصلاحية، الصندوق، الديون والملبنة. بالعربية والفرنسية وبدون إنترنت: البيانات تبقى في الهاتف. يحتاج التطبيق إلى رمز تفعيل.
+تسيير المحل على هاتف أندرويد: البيع، المخزون، تواريخ الصلاحية، الصندوق، الديون والملبنة. هاتف واحد أو عدة هواتف مرتبطة عبر الواي فاي أو نقطة اتصال. بالعربية والفرنسية وبدون خادم: البيانات تبقى في هواتف المحل. يحتاج التطبيق إلى رمز تفعيل.
 
 ## Installer ou mettre à jour · التثبيت والتحديث
 
